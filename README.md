@@ -28,6 +28,8 @@ If you use [Obtainium](https://github.com/ImranR98/Obtainium), add this
 repo's URL as a source. Obtainium will detect new releases and offer to
 update automatically.
 
+In the newer releases, the app can now update itself by downloading the latest release and installing them with you permission.
+
 ## Disclaimer
 
 Archive Inspector is a third-party tool. It is not affiliated with,
